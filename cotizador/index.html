@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>App Cotizador y Notas PDF para Técnicos y Oficios — 7 Días Gratis</title>
+  <meta name="description" content="Genera cotizaciones y notas de remisión en PDF con tu logo desde tu celular Android y envíalas por WhatsApp en 30 segundos. 7 días gratis, luego $299 MXN/mes." />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --border: #334155;
+      --ink: #f8fafc;
+      --muted: #94a3b8;
+      --sky: #0ea5e9;
+      --wa: #16a34a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 0 18px; }
+    header {
+      background: rgba(15, 23, 42, 0.92);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 0;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .brand { font-weight: 800; font-size: 1.05rem; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      background: var(--surface);
+      font-size: 0.95rem;
+    }
+    .btn-wa { background: var(--wa); border-color: var(--wa); color: #ffffff; }
+    .btn-sky { background: var(--sky); border-color: var(--sky); color: #082f49; }
+
+    .hero { padding: 44px 0 32px; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 24px;
+      align-items: center;
+    }
+    @media (max-width: 780px) { .hero-grid { grid-template-columns: 1fr; } }
+
+    h1 {
+      font-size: clamp(1.85rem, 4.4vw, 2.65rem);
+      font-weight: 900;
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+      margin-bottom: 14px;
+    }
+    .lead { color: var(--muted); font-size: 1.04rem; margin-bottom: 20px; }
+
+    /* Mockup visual del PDF real */
+    .pdf-preview {
+      background: #ffffff;
+      color: #0f172a;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+      font-size: 0.82rem;
+    }
+    .pdf-head {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 14px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .pdf-badge {
+      background: #0ea5e9;
+      color: #ffffff;
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-weight: 800;
+      text-align: center;
+      font-size: 0.74rem;
+    }
+    .pdf-body { padding: 14px 16px; }
+    .pdf-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 6px 0;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .pdf-total {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 900;
+      font-size: 1rem;
+      color: #0284c7;
+      padding-top: 10px;
+    }
+
+    section { padding: 26px 0; }
+    h2 { font-size: 1.4rem; font-weight: 800; margin-bottom: 14px; }
+    .grid3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .card h3 { font-size: 1.02rem; margin-bottom: 6px; }
+    .card p { font-size: 0.9rem; color: var(--muted); }
+
+    .offer-box {
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      border: 2px solid var(--wa);
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+    .price-big { font-size: 2rem; font-weight: 900; color: #34d399; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0 36px;
+      margin-top: 24px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    footer a { color: #f8fafc; font-weight: 600; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">Cotizador PDF Android</div>
+      <a class="btn btn-wa" href="https://wa.me/526625928572?text=Hola%2C%20quiero%20probar%207%20d%C3%ADas%20gratis%20la%20app%20Cotizador%20PDF" target="_blank" rel="noopener">
+        Probar 7 días gratis
+      </a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <h1>Cobra como profesional: cotizaciones y notas en PDF desde tu celular</h1>
+          <p class="lead">
+            Deja de mandar precios en texto suelto por WhatsApp. Crea presupuestos y notas de remisión con tu nombre, logo, garantía e IVA opcional en menos de 30 segundos — incluso sin internet.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <a class="btn btn-wa" href="https://wa.me/526625928572?text=Hola%2C%20quiero%20mi%20app%20Cotizador%20PDF%20personalizada%207%20d%C3%ADas%20gratis.%20Mi%20oficio%20es%3A%20" target="_blank" rel="noopener">
+              Pedir mi app personalizada (7 días gratis)
+            </a>
+          </div>
+          <p style="margin-top:10px; font-size:0.86rem; color:var(--muted);">
+            Te la mandamos lista por WhatsApp al <strong>662 592 8572</strong> con tus servicios precargados.
+          </p>
+        </div>
+
+        <div class="pdf-preview">
+          <div class="pdf-head">
+            <div>
+              <strong>Climas y Refrigeración</strong><br />
+              <span style="font-size:0.74rem; color:#cbd5e1;">Tel: 662 592 8572 · Presupuesto formal</span>
+            </div>
+            <div class="pdf-badge">COTIZACIÓN<br />COT-0014</div>
+          </div>
+          <div class="pdf-body">
+            <div style="margin-bottom:8px; color:#475569;">Cliente: <strong>Familia Hernández</strong></div>
+            <div class="pdf-row"><span>1 serv · Mantenimiento minisplit</span><strong>$650.00</strong></div>
+            <div class="pdf-row"><span>1 serv · Recarga de gas R410A</span><strong>$850.00</strong></div>
+            <div class="pdf-row"><span>1 pza · Cambio de capacitor</span><strong>$550.00</strong></div>
+            <div class="pdf-total"><span>TOTAL MXN</span><span>$2,050.00</span></div>
+            <div style="margin-top:10px; font-size:0.74rem; color:#64748b;">
+              Vigencia: 15 días · Garantía 30 días en mano de obra.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Hecha para técnicos, talleres y oficios en México</h2>
+      <div class="grid3">
+        <div class="card">
+          <h3>Climas, plomería y electricidad</h3>
+          <p>Botones rápidos con tus servicios frecuentes para cotizar en la misma visita al cliente.</p>
+        </div>
+        <div class="card">
+          <h3>Mecánicos, herreros y carpinteros</h3>
+          <p>Historial de presupuestos pendientes, aprobados o pagados, y notas de remisión al entregar.</p>
+        </div>
+        <div class="card">
+          <h3>100% offline en tu Android</h3>
+          <p>Funciona en obras, talleres o carreteras sin señal. Genera el PDF y compártelo por WhatsApp.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="offer-box">
+        <div>
+          <h2 style="margin-bottom:4px;">Pruébala 7 días gratis con tu logo</h2>
+          <p style="color:var(--muted);">Después solo <strong style="color:#fff;">$299 MXN al mes</strong> sin plazos forzosos. Si no te sirve, no pagas nada.</p>
+          <div class="price-big">$299 MXN / mes</div>
+        </div>
+        <a class="btn btn-wa" href="https://wa.me/526625928572?text=Hola%2C%20quiero%20probar%207%20d%C3%ADas%20gratis%20el%20Cotizador%20PDF.%20El%20nombre%20de%20mi%20negocio%20es%3A%20" target="_blank" rel="noopener">
+          Solicitar mi APK gratis hoy
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <span>WhatsApp directo: <strong>662 592 8572</strong></span>
+      <span><a href="../">Ver POS Android</a> · <a href="../catalogo/">Ver Catálogo Web WhatsApp</a></span>
+    </footer>
+  </main>
+</body>
+</html>

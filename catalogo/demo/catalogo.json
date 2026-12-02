@@ -1,0 +1,83 @@
+{
+  "business_name": "Taquería y Antojitos Don Pepe",
+  "initials": "TY",
+  "giro": "taqueria",
+  "city": "Ciudad Victoria, Tamps.",
+  "hours": "Mar–Dom 18:00 a 00:30",
+  "whatsapp": "526625928572",
+  "accent": "#C83E2B",
+  "products": [
+    {
+      "id": "tac1",
+      "name": "Orden de 5 Tacos al Pastor",
+      "category": "Tacos",
+      "price": 85,
+      "unit": "orden",
+      "icon": "🌮",
+      "description": "Con piña asada, cilantro, cebolla y salsas de la casa."
+    },
+    {
+      "id": "tac2",
+      "name": "Orden de 5 Tacos de Bistec",
+      "category": "Tacos",
+      "price": 95,
+      "unit": "orden",
+      "icon": "🥩",
+      "description": "Carne asada al carbón en tortilla recién hecha."
+    },
+    {
+      "id": "tac3",
+      "name": "Gringa de Pastor",
+      "category": "Especialidades",
+      "price": 75,
+      "unit": "pza",
+      "icon": "🧀",
+      "description": "Tortilla de harina grande con queso fundido y carne al pastor."
+    },
+    {
+      "id": "tac4",
+      "name": "Papa Asada Especial",
+      "category": "Especialidades",
+      "price": 115,
+      "unit": "pza",
+      "icon": "🥔",
+      "description": "Mantequilla, queso gratinado, bistec o pastor y crema."
+    },
+    {
+      "id": "tac5",
+      "name": "Quesadilla de Maíz con Queso",
+      "category": "Antojitos",
+      "price": 32,
+      "unit": "pza",
+      "icon": "🫓",
+      "description": "Queso Oaxaca derretido con opción de guisado."
+    },
+    {
+      "id": "tac6",
+      "name": "Frijoles Charros Chicos",
+      "category": "Complementos",
+      "price": 38,
+      "unit": "vaso",
+      "icon": "🍲",
+      "description": "Con tocino, salchicha, chorizo y chicharrón."
+    },
+    {
+      "id": "tac7",
+      "name": "Agua Fresca de Horchata 1 L",
+      "category": "Bebidas",
+      "price": 45,
+      "unit": "litro",
+      "icon": "🥤",
+      "description": "Preparada al día con canela natural."
+    },
+    {
+      "id": "tac8",
+      "name": "Refresco Vidrio 500 ml",
+      "category": "Bebidas",
+      "price": 26,
+      "unit": "pza",
+      "icon": "🍾",
+      "description": "Bien frío (Coca-Cola, Sprite o Fanta)."
+    }
+  ]
+}
